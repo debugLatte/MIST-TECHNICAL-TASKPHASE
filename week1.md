@@ -251,4 +251,10 @@ def main():
         else:
             print("That's not a valid option. Please enter 1, 2, or 3.")
 ```
+**3.2  Easy Frequency Analysis question where each letter is replaced by an emoji**
+Nonsense Novels — Stephen Leacock
+
+**3.3 Spiral cipher**
+taskphase{4r73m1s_n0_fOWL_PL4YPL5y}
+
 
